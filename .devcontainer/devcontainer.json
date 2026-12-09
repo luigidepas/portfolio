@@ -2,5 +2,6 @@
   "name": "portfolio",
   "dockerComposeFile": "../compose.yaml",
   "service": "web",
-  "workspaceFolder": "/app"
+  "workspaceFolder": "/app",
+  "remoteUser": "node"
 }
