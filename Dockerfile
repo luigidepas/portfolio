@@ -6,7 +6,7 @@ RUN mkdir -p /app/node_modules && chown -R node:node /app
 
 USER node
 
-COPY --chown=node:node package.json package-lock.json ./
+COPY --chown=node:node package.json package-lock.json .npmrc ./
 
 RUN npm ci
 
